@@ -1,0 +1,22 @@
+{
+  "name": "basic-typescript-app",
+  "version": "1.0.0",
+  "description": "A minimal TypeScript starter project used to demonstrate GitHub Actions CI.",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "clean": "rm -rf dist",
+    "start": "node dist/index.js",
+    "test": "npm run build && node dist/index.js"
+  },
+  "keywords": [
+    "typescript",
+    "github-actions",
+    "demo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5"
+  }
+}
